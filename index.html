@@ -353,6 +353,16 @@ pre { font-family: var(--mono); font-size: 11px; line-height: 1.8; color: rgba(2
   .h-hint { left: 100px; }
 }
 </style>
+
+  <meta name="description" content="Proof of Work (pow.dev) — Verifiable developer execution intelligence and investor overview." />
+  <meta property="og:title" content="Proof of Work (pow.dev) — Investor Overview" />
+  <meta property="og:description" content="Verifiable engineering execution metrics, schema architecture, and interactive Execution Score simulator." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0f'/%3E%3Ctext x='32' y='43' font-size='26' text-anchor='middle' fill='%23f59e0b' font-family='monospace' font-weight='700'%3EPOW%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/enhancements.css" />
+  <noscript><style>.rev{opacity:1!important;transform:none!important;}</style></noscript>
 </head>
 <body>
 
@@ -397,7 +407,7 @@ pre { font-family: var(--mono); font-size: 11px; line-height: 1.8; color: rgba(2
     <li><a href="#closing" onclick="closeNav()"><span class="nn">11</span>The Ask</a></li>
   </ul></nav>
 
-  <div class="nav-foot">CONFIDENTIAL<br>© 2025 Proof of Work<br>pow.dev</div>
+  <div class="nav-foot">INVESTOR DECK<br>© 2025 Proof of Work<br>pow.dev</div>
 </div>
 
 <main>
@@ -407,8 +417,8 @@ pre { font-family: var(--mono); font-size: 11px; line-height: 1.8; color: rgba(2
   <div class="h-grid"></div>
   <div class="h-glow"></div>
   <div class="h-body">
-    <div class="h-badge"><div class="h-dot"></div>Confidential Investor Deck · 2025</div>
-    <div class="h-title">PROOF<br><span class="g">OF</span><br><span class="f">WORK</span></div>
+    <div class="h-badge"><div class="h-dot"></div>Public Investor Overview · 2026</div>
+    <h1 class="h-title">PROOF<br><span class="g">OF</span><br><span class="f">WORK</span></h1>
     <p class="h-sub">A global developer performance intelligence platform that measures real engineering execution — not social popularity.</p>
     <div class="h-stats">
       <div class="h-stat"><span class="hv">26M+</span><span class="hl">GitHub Devs</span></div>
@@ -555,7 +565,7 @@ pre { font-family: var(--mono); font-size: 11px; line-height: 1.8; color: rgba(2
   global_rank = <span class="fn">RANK</span>() <span class="kw">OVER</span> (
     <span class="kw">ORDER BY</span> execution_score <span class="kw">DESC</span>
   ),
-  score_updated_at = <span class="fn">NOW</span>()
+  last_synced_at = <span class="fn">NOW</span>()
 <span class="kw">WHERE</span> id = <span class="gl">:developer_id</span>;</pre></div>
       </div>
     </div>
@@ -925,7 +935,7 @@ pre { font-family: var(--mono); font-size: 11px; line-height: 1.8; color: rgba(2
     <div>
       <div class="cbig">THE<br><span class="g">BLOOMBERG</span><br>TERMINAL<br>FOR<br>DEVELOPERS.</div>
       <a href="mailto:founders@pow.dev" class="cemail">founders@pow.dev</a>
-      <div class="cmeta">pow.dev<br>Confidential · 2025</div>
+      <div class="cmeta">pow.dev<br>Public Overview · 2026</div>
     </div>
     <div>
       <div style="font-family:var(--mono);font-size:8px;letter-spacing:3px;color:var(--gold);text-transform:uppercase;margin-bottom:18px;">Funding round</div>
@@ -1014,5 +1024,6 @@ var ro = new IntersectionObserver(function(entries) {
 
 document.querySelectorAll('.rev').forEach(function(el) { ro.observe(el); });
 </script>
+  <script type="module" src="src/powDemo.js"></script>
 </body>
 </html>
