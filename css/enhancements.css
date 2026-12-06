@@ -1,0 +1,94 @@
+/* Accessibility, Mobile Schema, Print/PDF & Execution Score Simulator Enhancements */
+
+@media (max-width: 520px) {
+  .sh,
+  .sc:nth-child(3),
+  .sc:nth-child(4) {
+    display: block !important;
+  }
+}
+
+/* Ensure minimum legible contrast on dark surfaces */
+.eyebrow,
+.caption,
+.meta {
+  font-size: max(0.75rem, 12px);
+}
+
+:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rev {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+.pow-simulator {
+  margin: 2rem auto;
+  max-width: 960px;
+  background: #111118;
+  color: #f5f2eb;
+  border: 1px solid rgba(245, 242, 235, 0.2);
+  border-radius: 14px;
+  padding: 1.5rem;
+}
+
+.pow-simulator h3 {
+  margin-bottom: 0.75rem;
+  font-size: 1.15rem;
+  color: #fbbf24;
+}
+
+.pow-sim-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.pow-sim-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.82rem;
+  color: #cbd5e1;
+}
+
+.pow-sim-output {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid rgba(245, 242, 235, 0.14);
+}
+
+.pow-score-pill {
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: #34d399;
+}
+
+@media print {
+  #ham,
+  #nav,
+  #ov,
+  #progress,
+  .pow-simulator button {
+    display: none !important;
+  }
+  .rev {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  section {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+}
