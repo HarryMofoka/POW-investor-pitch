@@ -1,0 +1,13 @@
+{
+  "name": "pow-investor-pitch",
+  "version": "2.0.0",
+  "description": "Proof of Work (pow.dev) — Public investor pitch deck with interactive Execution Score simulator, valid PostgreSQL/TS snippets, PDF print support, and gated Pages CI.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "lint": "node --check src/powDemo.js && node --check tests/pow.test.mjs",
+    "test": "node --test tests/pow.test.mjs",
+    "serve": "npx --yes serve ."
+  },
+  "license": "MIT"
+}
